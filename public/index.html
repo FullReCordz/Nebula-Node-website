@@ -231,6 +231,21 @@ figure{margin:0}figcaption{margin-top:14px}
 .res small{font-size:17px;color:var(--mute)}.res strong{font-weight:700;font-stretch:75%;font-size:clamp(56px,7vw,104px);line-height:1;margin:8px 0 6px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.res span{font-size:20px}
 @media(max-width:800px){.nums,.lead2,.calc{grid-template-columns:1fr}.nums>div{padding-right:0;padding-bottom:26px}.nums>div+div{padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.12)}.calc .res{border-left:0;border-top:1px solid rgba(255,255,255,.12)}.cmp td{padding-right:14px}}
 .ft p.slogan{margin-top:28px;color:#fff;font-weight:700;font-stretch:75%;font-size:clamp(28px,2.6vw,38px);line-height:1;text-transform:uppercase}.two p.lead3{text-wrap:balance;margin:0 0 28px;color:#fff;font-size:clamp(20px,2vw,28px);line-height:1.35}
+/* ===== Nebula Verified (coming soon) ===== */
+.nv .tag{margin-bottom:22px}.nv-top{display:grid;grid-template-columns:1.25fr .75fr;gap:44px clamp(28px,5vw,80px);align-items:center}
+.nv-ex{border:1px dashed rgba(255,255,255,.35);border-radius:var(--r-lg);padding:clamp(22px,2.4vw,32px);background:rgba(8,4,20,.6)}
+.nv-ex figcaption{margin:0 0 22px;display:flex;justify-content:space-between;gap:16px;color:#fff;font-weight:600;font-size:15px}.nv-ex figcaption span{font-weight:400;color:rgba(255,255,255,.68)}
+.nv-s{display:flex;align-items:baseline;gap:12px}.nv-s b{font-weight:700;font-stretch:75%;font-size:clamp(84px,8vw,120px);line-height:.85}.nv-s span{color:var(--mute)}
+.nv-m{height:4px;border-radius:4px;margin:22px 0 10px;background:linear-gradient(90deg,var(--violet),var(--magenta) 92%,rgba(255,255,255,.18) 92%)}
+.nv-ex dl{margin:0}.nv-ex dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}.nv-ex dt{color:var(--mute)}.nv-ex dd{margin:0;text-align:right}
+.nv-ex p{margin:16px 0 0;font-size:15px;color:var(--mute)}.nv-ex p b{color:#fff;font-weight:600}
+.nv-w{list-style:none;padding:0;margin:72px 0 0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.12)}
+.nv-w li{padding:28px 24px 8px 0}.nv-w li+li{padding-left:24px;border-left:1px solid rgba(255,255,255,.12)}
+.nv-w small{display:block;font-size:14px;color:rgba(255,255,255,.68);margin-bottom:14px}.nv-w h3{margin:0 0 12px;font-weight:600;font-stretch:75%;font-size:clamp(28px,2.4vw,36px);line-height:1.02;text-wrap:balance}.nv-w p{margin:0;color:var(--mute)}
+.nv-end{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:28px 40px;margin-top:56px}.nv-end p{margin:0;font-size:clamp(20px,2vw,28px);line-height:1.35}
+@media(max-width:1000px){.nv-w{grid-template-columns:1fr 1fr}.nv-w li:nth-child(odd){padding-left:0;border-left:0}.nv-w li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12);margin-top:24px}}
+@media(max-width:800px){.nv-top{grid-template-columns:1fr}}
+@media(max-width:560px){.nv-w{grid-template-columns:1fr}.nv-w li,.nv-w li+li{padding:24px 0 0;border-left:0}.nv-w li+li{border-top:1px solid rgba(255,255,255,.12);margin-top:24px}}
 </style><noscript><style>.dim{opacity:1}</style></noscript></head>
 <body>
 <header id="top"><a class="logo" href="#top" aria-label="Nebula Node home"><img src="media/logo-f19f9af4.webp" alt="" height="34"><span>Nebula Node</span></a>
@@ -261,6 +276,12 @@ figure{margin:0}figcaption{margin-top:14px}
 <section class="sec" id="stellar" aria-labelledby="h-stellar"><h2 id="h-stellar">Ask your fleet a question.</h2>
 <div class="two wide st"><div><span class="tag">Early access</span><p class="q">“Which GPUs were idle this week?”</p><p>Stellar looks through your readings, answers in plain words and shows its evidence. When it can’t confirm something, it says so.</p><p class="fine">Off until your administrator turns it on.</p></div>
 <div class="win" id="stWin"><div class="bar"><i></i><i></i><i></i><b>AI Workspace</b><button class="vp" type="button" aria-label="Pause the recording"><i></i></button></div><div class="shot st-shot"><video class="" data-clip="stellar" data-src="media/stellar-ac950a81.mp4" data-poster="media/stellar-09e54ae3.webp" width="1376" height="832" muted playsinline preload="none" disablepictureinpicture role="img" aria-label="Recording of the AI Workspace: the question Which GPUs were idle this week is typed into Stellar’s question box"></video></div></div></div></section>
+<section class="sec nv" id="verified" aria-labelledby="h-verified"><div class="nv-top"><div><span class="tag">Coming soon</span><h2 id="h-verified">Know the GPU before you trust it.</h2>
+<p class="intro">Nebula Verified will give every GPU a health score out of 100, based on what was measured. Think of it as a history report for GPUs.</p></div>
+<figure class="nv-ex"><figcaption>Example <span>Drawing, not a real GPU</span></figcaption><div class="nv-s"><b>92</b><span>out of 100</span></div><div class="nv-m" aria-hidden="true"></div>
+<dl><div><dt>Memory errors</dt><dd>None seen</dd></div><div><dt>Temperature</dt><dd>In its normal range</dd></div><div><dt>Measured over</dt><dd>30 days</dd></div></dl><p><b>Next GPU: no score yet.</b> Not enough data.</p></figure></div>
+<ul class="nv-w"><li><small>GPU clouds and suppliers</small><h3>Show your GPUs are in good shape.</h3><p>Share a health page with customers before they rent.</p></li><li><small>Buyers and sellers</small><h3>Know what you’re buying.</h3><p>See a GPU’s health report before it changes hands.</p></li><li><small>Lenders and insurers</small><h3>See what stands behind the loan.</h3><p>Check the condition of the GPUs you’re funding.</p></li><li><small>Large companies</small><h3>Check before you commit.</h3><p>Compare GPU health before you sign for capacity.</p></li></ul>
+<div class="nv-end"><p>No data, no score. And nobody can pay for a better one.</p><a class="btn glass3d" href="#contact" data-open="ct" data-subject="Nebula Verified early access"><span>Ask about early access</span></a></div></section>
 <section class="sec" id="compare" aria-labelledby="h-compare"><h2 id="h-compare">You may already have dashboards. Here’s what’s missing.</h2>
 <table class="cmp"><thead><tr><th scope="col">General monitoring tools</th><th scope="col">Nebula Node</th></tr></thead><tbody><tr><td>Built to watch everything</td><td>Built for GPU fleets</td></tr><tr><td>You assemble the dashboards</td><td>The views are ready</td></tr><tr><td>Shows the numbers</td><td>Shows what to look at first</td></tr><tr><td>Made for engineers</td><td>Clear to engineers and CTOs</td></tr></tbody></table><p class="aside">Keep the tools you like. Nebula Node sits happily beside them.</p></section>
 <div class="band" style="--bp:40% 90%" aria-hidden="true"></div><section class="sec" id="cost" aria-labelledby="h-cost"><h2 id="h-cost">What is waiting costing you?</h2>
@@ -332,7 +353,7 @@ function submitEnquiry(type,payload){
  return new Promise(function(ok,no){setTimeout(function(){fail?no(new Error('demo error')):ok({demo:true})},900)})}
 function showForm(k){document.querySelectorAll('.switch button').forEach(function(b){var on=b.dataset.form===k;b.setAttribute('aria-pressed',on);document.getElementById('panel-'+b.dataset.form).hidden=!on})}
 document.querySelectorAll('.switch button').forEach(function(b){b.addEventListener('click',function(){showForm(b.dataset.form)})});
-document.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener('click',function(){showForm(a.dataset.open);var s=document.getElementById('ct-subject');if(a.dataset.subject&&s&&!s.value)s.value=a.dataset.subject})});
+document.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener('click',function(){showForm(a.dataset.open);var s=document.getElementById('ct-subject');if(a.dataset.subject&&s&&(!s.value||s.value===s.dataset.auto))s.value=s.dataset.auto=a.dataset.subject})});
 if(NEBULA_FORMS.mode!=='demo'){var dn=document.querySelector('[data-demo]');if(dn)dn.remove()}
 document.querySelectorAll('.nform').forEach(function(f){
  var type=f.dataset.type,btn=f.querySelector('[type=submit]'),lab=btn.firstElementChild,orig=lab.textContent,st=f.querySelector('.status'),done=f.parentNode.querySelector('.done'),started=false,t0=Date.now(),

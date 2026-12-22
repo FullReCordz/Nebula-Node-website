@@ -1,10 +1,12 @@
 # Nebula Node website
 
-The landing page for Nebula Node. It is one self-contained file, `public/index.html`: fonts, images and recordings are all inside it. There is no server, database or build step.
+The landing page for Nebula Node. It is one page, `public/index.html`, with its recordings, stills and font in `public/media`. There is no server, database or build step.
+
+Each recording downloads only when a visitor is about to see it. Files in `public/media` are cached for a year, so when you change one, give it a new name and update the page.
 
 ## See it locally
 
-Open `public/index.html` in a browser. The forms send for real from there too.
+Open `public/index.html` in a browser, keeping the `media` folder beside it. The forms send for real from there too.
 
 ## Forms
 
